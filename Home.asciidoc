@@ -1,0 +1,8 @@
+Welcome to the hello-word wiki!
+
+README adalah sebuah berkas yang berisi informasi tentang berkas lain di dalam direktori atau arsip perangkat lunak komputer. Sebuah bentuk dokumentasi, biasanya adalah berkas teks sederhana yang bernama READ.ME, README.TXT, README.md (untuk berkas teks yang menggunakan markup markdown), README.1ST – atau hanya README.
+CARA MEMBUAT MD FILE.
+Di sudut kanan atas, di sebelah avatar atau identitas Anda, klik lalu pilih Repositori baru .
+Beri nama repositori Anda hello-world.
+Tulis deskripsi singkat.
+Pilih Inisialisasi repositori ini dengan README .
